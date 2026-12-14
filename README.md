@@ -75,13 +75,3 @@ Because the entire application is self-contained inside **`os_cs_simulator.html`
 ```
 
 ---
-
-##  Project Team
-
-**Alliance School of Advanced Computing, Alliance University, Bengaluru**  
-*B.Tech in Computer Science and Engineering (AI & ML)*
-
-* **Monesh S** (`2023BCSE07AED128`)
-* **Pragun Hagaldvite** (`2023BCSE07AED126`)
-* **Kalyan Kumar N** (`2023BCSE07AED129`)
-* **Purushottam Medhe** (`2023LCSE07AED43`)
